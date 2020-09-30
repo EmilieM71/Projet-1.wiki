@@ -1,7 +1,7 @@
 Objectifs
 ## Jours 1 : Finir la WireFrame sur Sigma
-- Choix des élements : liens du footer
-- Choix des élements : liens du menu
+- ~~Choix des élements : liens du footer~~
+- ~~Choix des élements : liens du menu~~
 
 ## Jours 2 : Finir la base commune du HTML/CSS
 - Creation footer/header
