@@ -6,7 +6,7 @@ Objectifs
 ## Jours 2 : Finir la base commune du HTML/CSS
 - Creation footer/header
 - Choix typo (font/couleur/size)
-
+- Choix de la couleur d'action
 ## Jours 3 : Finir ça page perso
 - Choix image
 - Creation du squelette de la page.
